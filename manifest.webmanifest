@@ -1,0 +1,26 @@
+{
+  "name": "For Martina, Always",
+  "short_name": "Martina",
+  "description": "A private birthday keepsake for Martina.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171311",
+  "theme_color": "#171311",
+  "orientation": "any",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

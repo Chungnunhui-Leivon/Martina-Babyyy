@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#171311">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Martina, Always">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="format-detection" content="telephone=no">
+  <title>For Martina, Always</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=DM+Sans:wght@300;400;500&amp;family=Italiana&amp;display=swap" media="print" onload="this.media='all'">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="topbar" id="topbar">
+    <span><i aria-hidden="true">M</i> FOR MARTINA, ALWAYS</span>
+    <button id="musicToggle" class="music-toggle hidden" type="button" aria-pressed="false" aria-label="Play music">
+      ♪ <span>Music: off</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="opening screen book-page" id="home" data-book-page aria-hidden="false">
+      <p class="eyebrow">A little something, made just for you</p>
+      <h1>For Martina,<br><em>Always.</em></h1>
+      <p class="intro">A keepsake of all the little things that make you so special.</p>
+      <button class="envelope" id="envelopeButton" type="button" aria-label="Open your birthday envelope">
+        <span>To my favourite person</span>
+        <b aria-hidden="true">✦</b>
+      </button>
+      <p class="open-envelope-hint">Open your letter</p>
+    </section>
+
+    <section class="opening screen birthday-cake-page book-page hidden" id="birthdayCake" data-book-page aria-hidden="true">
+      <p class="eyebrow">A wish, just for you</p>
+      <h1>Happy Birthday,<br><em>Martina.</em></h1>
+      <div class="cake-stage" id="cakeStage" aria-label="Birthday photograph with candles">
+        <figure class="birthday-photo">
+          <img src="assets/first cake pic.jpeg" alt="Martina celebrating with her 21st birthday cake">
+          <div class="photo-candle-mask" aria-hidden="true">
+            <span class="photo-candle"><i></i></span>
+            <span class="photo-candle"><i></i></span>
+            <span class="photo-candle"><i></i></span>
+          </div>
+        </figure>
+      </div>
+
+      <p class="candle-instruction" id="candleInstruction">Happy birthday to you...</p>
+      <button class="primary candle-button" id="candleButton" type="button" disabled>Make a wish</button>
+      <p class="blow-hint" id="blowHint">When the song ends, tap to allow the microphone and blow—or press and hold.</p>
+    </section>
+
+    <section class="letter-intro screen book-page hidden" id="letterIntro" data-book-page aria-hidden="true">
+      <div class="letter-intro-copy">
+        <p class="eyebrow">A few favourite chapters</p>
+        <h2>An unexpected roommate became<br><em>one of my favourite people.</em></h2>
+        <p>Dear Martina, here are a few of my favourite memories with you.</p>
+        <button class="primary" id="beginButton" type="button">Turn the page <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="blessing-strip book-page hidden" data-book-page aria-hidden="true" aria-label="Birthday blessing photographs">
+      <p class="eyebrow">The love around you</p>
+      <div class="blessing-grid">
+        <figure class="photo-card" data-caption="A birthday blessing"><img src="assets/ania blessings by yoh and me.jpeg" alt="Martina receiving birthday blessings" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Birthday blessings"><img src="assets/blessings.jpeg" alt="Friends blessing Martina on her birthday" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Birthday blessings"><img src="assets/bday blessings.jpeg" alt="Birthday blessing moment" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="A cake, a wish and our love"><img src="assets/bday pic.jpeg" alt="Martina celebrating with friends" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="chapter room-chapter book-page hidden" data-book-page aria-hidden="true">
+      <div class="chapter-heading">
+        <p class="eyebrow">Where it all began</p>
+        <h2>Room No. 9 — <em>Where It All Began</em></h2>
+      </div>
+      <div class="journal-text">
+        <p>When you first came into Room No. 9, I remember you as this innocent, quiet girl. You seemed reserved, almost nonchalant, and I had no idea how much of a place you would eventually occupy in my life.</p>
+        <p>We were simply two girls studying in the same department and sharing the same room. As the days passed, the silence slowly gave way to conversations, laughter, stories and little expressions of affection.</p>
+        <p>You became more comfortable sharing and expressing yourself. Somewhere along the way, the girl I once found difficult to read became someone with whom I could share almost everything.</p>
+        <p>I never imagined that an unexpected roommate would eventually become someone I would consider family.</p>
+      </div>
+      <div class="photo-grid chapter-photos">
+        <figure class="photo-card" data-caption="Room No. 9 · the beginning">
+          <img src="assets/room9.jpeg" alt="Room No. 9" loading="lazy">
+          <figcaption>Room No. 9 · the beginning</figcaption>
+        </figure>
+        <figure class="photo-card" data-caption="One of our earliest memories">
+          <img src="assets/first camera pic.jpeg" alt="An early photograph together" loading="lazy">
+          <figcaption>One of our first memories</figcaption>
+        </figure>
+      </div>
+      <p class="closing-line">“Some of the most meaningful stories begin without an introduction.”</p>
+    </section>
+    <section class="chapter room-video-page book-page hidden" data-book-page aria-hidden="true">
+      <p class="eyebrow">A little moment kept</p>
+      <h2>Room No. 9</h2>
+      <figure class="room-video">
+        <video src="assets/room9 vid.mp4" controls preload="none" playsinline></video>
+        <figcaption>A moment from our first home together</figcaption>
+      </figure>
+    </section>
+
+    <section class="archive chapter book-page hidden" data-book-page aria-hidden="true">
+      <p class="eyebrow">A collection of moments</p>
+      <h2>The Martina <em>Archive</em></h2>
+      <div class="archive-photos">
+        <figure class="photo-card" data-caption="Roommates"><img src="assets/roomies (2).jpeg" alt="Roommates together" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Three of us"><img src="assets/3 of us.jpeg" alt="Three friends together" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Our little beginning"><img src="assets/us 3.jpeg" alt="Friends together" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="After class"><img src="assets/class collony.jpeg" alt="Friends after class" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="A favourite ordinary day"><img src="assets/us fav.jpeg" alt="A favourite photograph together" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Sunday together"><img src="assets/sunday of love.jpeg" alt="Sunday together" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="A meal and a memory"><img src="assets/soup chow.jpeg" alt="Eating together" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="At the market"><img src="assets/market.jpeg" alt="At the market" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Pam Sunday"><img src="assets/us pam sunday.jpeg" alt="Pam Sunday photograph" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Still us"><img src="assets/farewwll sakalu three of us.jpeg" alt="Friends at a farewell" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="A familiar face"><img src="assets/cute solo.jpeg" alt="Portrait of Martina" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="One more memory"><img src="assets/room party.jpeg" alt="A celebration with friends" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="chapter little-things book-page hidden" data-book-page aria-hidden="true">
+      <p class="eyebrow">The Little Things · an unplanned scrapbook</p>
+      <h2>Moments Worth <em>Keeping</em></h2>
+      <p class="scrapbook-intro">Funny roommate photographs, favourite selfies, candid memories and ordinary days that became a collection of their own.</p>
+      <div class="scrapbook">
+        <figure class="photo-card scrap scrap-a" data-caption="An ordinary day worth keeping"><img src="assets/ania cake.jpeg" alt="Martina with a cake" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-b" data-caption="Evidence of far too many conversations"><img src="assets/bday.jpeg" alt="Birthday moment" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-c" data-caption="One more memory for the collection"><img src="assets/dance.jpeg" alt="Friends dancing" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-d" data-caption="Some moments are better unplanned"><img src="assets/fish.jpeg" alt="A candid moment" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-e" data-caption="A little joy"><img src="assets/fav pic.jpeg" alt="A favourite photograph" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-f" data-caption="Pam Sunday"><img src="assets/pam sunday.jpeg" alt="Pam Sunday photograph" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-g" data-caption="A happy celebration"><img src="assets/my bday.jpeg" alt="A birthday celebration" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-h" data-caption="Still laughing"><img src="assets/smt.jpeg" alt="A candid memory" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-i" data-caption="A familiar face"><img src="assets/thoipi cleaps.jpeg" alt="Friends together" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-j" data-caption="Another ordinary day kept"><img src="assets/with firends.jpeg" alt="Friends together" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-k" data-caption="Meitei dress day"><img src="assets/with meitei dress.jpeg" alt="Friends in Meitei dress" loading="lazy"></figure>
+        <figure class="photo-card scrap scrap-l" data-caption="One of our favourite selfies"><img src="assets/yohyoh both of then.jpeg" alt="Two friends taking a mirror photograph" loading="lazy"></figure>
+      </div>
+      <p class="closing-line">“An ordinary day worth keeping.”</p>
+    </section>
+
+    <section class="chapter intimate-chapter book-page hidden" data-book-page aria-hidden="true">
+      <p class="eyebrow">A few things I hope you see</p>
+      <h2>Things You May Not Know <em>About Yourself</em></h2>
+      <div class="portrait-layout">
+        <figure class="photo-card portrait-feature" data-caption="Just being you">
+          <img src="assets/her.jpeg" alt="Portrait of Martina" loading="lazy">
+        </figure>
+        <aside class="handwritten-notes" aria-label="Personal notes">
+          <p><strong>Your quietness</strong>I still remember the quiet girl I first met. I wonder whether you realise how much warmth you carry beneath that quiet exterior.</p>
+          <p><strong>Your thoughtful nature</strong>You notice the little things. Sometimes, things I forget that I have even mentioned, you remember.</p>
+          <p><strong>Your kindness</strong>I have seen you put other people's happiness before your own. I hope you remember that your happiness deserves the same consideration.</p>
+          <p><strong>Your presence</strong>You are one of those people around whom I don't have to pretend. I can be vulnerable, childish, confused or completely myself.</p>
+          <p><strong>Your creativity</strong>I love the way you turn feelings into words. Your poems make ordinary emotions feel worth keeping.</p>
+          <p><strong>The person you are</strong>I admire the daughter, sister, friend and individual you are becoming.</p>
+        </aside>
+        <figure class="photo-card mirror-feature" data-caption="The mirror photograph">
+          <img src="assets/fav us.jpeg" alt="A photograph of us together" loading="lazy">
+        </figure>
+      </div>
+      <p class="closing-line">“Perhaps you see these things as ordinary parts of yourself. I see them as some of the reasons you are so special.”</p>
+    </section>
+
+    <section class="chapter dreams-chapter book-page hidden" data-book-page aria-hidden="true">
+      <p class="eyebrow">For all the things you still want to become</p>
+      <h2>The Dreams I Hope You <em>Never Abandon</em></h2>
+      <div class="writing-desk">
+        <div class="dream-illustrations" aria-label="Illustrations of Martina's dreams">
+          <span>little library</span><span>cosy bakery</span><span>poetry desk</span><span>crochet &amp; cross-stitch</span><span>peaceful home</span>
+        </div>
+        <button class="open-book" id="dreamBook" type="button" aria-expanded="false">
+          <span>To the Martina<br>You Will Become</span>
+          <div class="dream-letter" id="dreamLetter">
+            <p>May you keep writing, creating and making things with your hands. May you have your little library, a bakery filled with everything you dream of, and a peaceful, comfortable life.</p>
+            <p>You don't have to become famous to become extraordinary. Protect the things that make you feel alive, and allow yourself to grow at your own pace.</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <section class="chapter apfo-chapter book-page hidden" data-book-page aria-hidden="true">
+      <p class="eyebrow">A letter to Apfo</p>
+      <h2>To the Man Who <em>Raised My Friend</em></h2>
+      <button class="sealed-envelope" id="apfoEnvelope" type="button" aria-expanded="false">
+        <span class="address">Apfo</span>
+        <span class="wax-seal" aria-hidden="true">M</span>
+      </button>
+      <article class="apfo-letter" id="apfoLetter">
+        <p class="eyebrow">Dear Apfo,</p>
+        <p>I never had the privilege of knowing you, but I have come to know a little of you through the daughter you raised. I have watched your daughter grow into a beautiful young lady, and I hope you know how much goodness she carries within herself.</p>
+        <p>There are little things about her that make me admire the person she is: her punctuality, her thoughtfulness, her kindness and the way she remembers even the smallest details.</p>
+        <p>Some values are not simply taught through words. They become part of a person's character through the love and upbringing they receive. I am grateful that I got to meet your daughter. I know you would be very proud of who she has become. I am proud of her too.</p>
+        <p>I don't know exactly where life will take her or what her future will look like. But I hope she never measures her worth only through worldly recognition or achievements. The goodness of her presence is already meaningful.</p>
+        <p>Please keep blessing her as she continues to grow.</p>
+        <p>And don't worry. I am there for her. I will take good care of her, my friend.</p>
+        <p class="signature">With gratitude and prayers.</p>
+      </article>
+      <p class="closing-line">“Some people continue to be remembered through the goodness they leave behind.”</p>
+    </section>
+
+    <section class="chapter journey-chapter book-page hidden" data-book-page aria-hidden="true">
+      <p class="eyebrow">A friendship beyond Room No. 9</p>
+      <h2>If Life Takes Us to <em>Different Places</em></h2>
+      <div class="road" aria-hidden="true"><span></span></div>
+      <ol class="journey-timeline">
+        <li><strong>Then</strong><span>Room No. 9</span></li>
+        <li><strong>Somewhere</strong><span>Growing closer</span></li>
+        <li><strong>Today</strong><span>Room No. 22</span></li>
+        <li><strong>Always</strong><span>Wherever life takes us</span></li>
+      </ol>
+      <div class="journey-text">
+        <p>I don't know where life will take either of us. Perhaps we will live in different places, follow different paths and become occupied with entirely different chapters of life.</p>
+        <p>I want us to become a home for each other. A place where neither of us has to pretend to be strong. A place where we can return with happiness, disappointments, mistakes, dreams and ordinary stories.</p>
+        <p>You were never just an ordinary friend I happened to meet in college. You became someone I consider family.</p>
+      </div>
+      <div class="journey-photos photo-grid three">
+        <figure class="photo-card" data-caption="Different roads"><img src="assets/roomies.jpeg" alt="Friends together" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Growing closer"><img src="assets/us.jpeg" alt="A moment together" loading="lazy"></figure>
+        <figure class="photo-card" data-caption="Wherever life takes us"><img src="assets/with sister.jpeg" alt="Martina with friends" loading="lazy"></figure>
+      </div>
+      <p class="closing-line">“Different rooms. Different roads. Still a familiar home.”</p>
+    </section>
+
+    <section class="final-letter book-page hidden" data-book-page aria-hidden="true">
+      <div class="final-letter-grid">
+        <figure class="photo-card final-photo" data-caption="Our favourite memory">
+          <img src="assets/my bday with baby 21.jpeg" alt="A precious photograph together" loading="lazy">
+          <figcaption>Our favourite memory</figcaption>
+        </figure>
+        <article class="letter-sheet">
+          <p class="eyebrow">For Martina, Always</p>
+          <h2>Dear Martina,</h2>
+          <p>Happy twenty-first birthday.</p>
+          <p>If there is one thing I want you to know today, it is that meeting you has been one of the loveliest blessings of my life.</p>
+          <p>When I think about how we first met, I still find it fascinating that something as ordinary as sharing a hostel room could eventually become something so meaningful.</p>
+          <p>From Room No. 9 to Room No. 22, from our early conversations to all the things we now share without hesitation, we have collected so many little memories.</p>
+          <p>Thank you for being someone I can talk to without filtering every thought. Thank you for listening, remembering, noticing and caring in ways that sometimes go unnoticed.</p>
+          <p>I hope you never feel that you have to pretend to be strong around me. You can come to me with your happiest news, your most confusing thoughts, your disappointments and even your silence.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-letter letter-continuation book-page hidden" data-book-page aria-hidden="true">
+      <article class="letter-sheet">
+          <p class="eyebrow">For Martina, Always</p>
+          <h2>And always,</h2>
+          <p>I hope you continue to write, create, dream and discover yourself. I hope you become everything you wish to become, but never feel pressured to become someone the world expects you to be.</p>
+          <p>I hope you find a life that feels peaceful, meaningful and genuinely yours. Whenever life becomes overwhelming, I hope you remember that you have someone who will always wish good things for you.</p>
+          <p>I cannot promise that life will always keep us in the same room, the same place or even the same routine. But I hope we never become strangers to the little things that made us friends.</p>
+          <p>I want our friendship to become a home for each other.</p>
+          <p>Thank you for being my roommate, my friend, my comfort and my family.</p>
+          <p>I am so proud of the person you are, Martina.</p>
+          <p>Happy birthday, my Ania.</p>
+          <p class="signature">With all my love and prayers,<br><em>Your friend.</em></p>
+      </article>
+    </section>
+
+    <section class="last-page book-page hidden" id="lastPage" data-book-page aria-hidden="true">
+      <blockquote>“Some people become part of your story.<br><em>A few become part of your home.</em>”</blockquote>
+      <h2>Happy 21st Birthday, Martina.</h2>
+      <p>ALWAYS, YOUR FRIEND</p>
+    </section>
+  </main>
+
+  <nav class="book-navigation hidden" id="bookNavigation" aria-label="Story pages">
+    <button class="page-button" id="previousPage" type="button" aria-label="Previous page">←</button>
+    <span id="pageCount" aria-live="polite"></span>
+    <button class="page-button" id="nextPage" type="button" aria-label="Next page">→</button>
+  </nav>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxCaption">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photograph">×</button>
+    <figure>
+      <img id="lightboxImage" src="" alt="">
+      <figcaption><span id="lightboxCaption"></span></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
